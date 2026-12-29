@@ -1,0 +1,7 @@
+Place the required JDBC driver JAR files in this folder before running:
+
+1. sqlite-jdbc-3.x.x.jar   (from Maven Central: org.xerial:sqlite-jdbc)
+2. slf4j-api-2.x.x.jar     (required by sqlite-jdbc 3.4x+; from Maven Central: org.slf4j:slf4j-api)
+3. slf4j-nop-2.x.x.jar     (optional, silences SLF4J console notice)
+
+Add these JARs to your IDE project Libraries (IntelliJ IDEA, NetBeans, or Eclipse).
